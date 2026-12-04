@@ -43,7 +43,9 @@ async function startServer(): Promise<void> {
   await checkDatabaseConnection();
   console.log("PostgreSQL connected.");
 
-  await redisConnection.connect();
+  if (redisConnection.status === "wait") {
+    await redisConnection.connect();
+  }
   await redisConnection.ping();
   console.log("Redis connected.");
 
