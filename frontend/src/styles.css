@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+:root{font-family:'DM Sans',sans-serif;color:#eef2ff;background:#090d18;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}body{margin:0;min-width:320px;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#17213b 0%,#090d18 55%)}
+.shell{max-width:1080px;margin:auto;padding:28px 32px}.nav{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.01em}
+.brand-mark{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:#c5f36b;color:#111827;font-family:'Space Grotesk';font-weight:700}
+.nav-tag{margin-left:auto;font-size:10px;letter-spacing:.18em;color:#a4b1ca;border:1px solid #29334a;border-radius:20px;padding:7px 11px}
+.hero{padding:100px 0 58px;max-width:690px}.eyebrow{font-size:11px;letter-spacing:.22em;color:#c5f36b;font-weight:700}
+h1{font:600 clamp(48px,8vw,78px)/1.02 'Space Grotesk';letter-spacing:-.065em;margin:22px 0}
+h1 span{color:#9eabc5}.intro{color:#a4aec3;font-size:17px;line-height:1.7;max-width:540px}
+.status-card{display:flex;align-items:center;gap:14px;margin-top:34px;padding:17px 20px;border:1px solid #28334a;border-radius:14px;background:#111827aa;max-width:470px}
+.status-dot{width:9px;height:9px;border-radius:50%;background:#eab308;box-shadow:0 0 16px currentColor}.status-dot.online{background:#a3e635}.status-dot.offline{background:#fb7185}
+.status-card strong{font-size:14px}.status-card p{margin:4px 0 0;color:#8d9ab2;font-size:12px}.status-label{margin-left:auto;font-size:10px;letter-spacing:.15em;color:#a3e635}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{border:1px solid #28334a;background:#101725a8;border-radius:16px;padding:22px;min-height:170px}
+.feature>span{color:#c5f36b;font-size:11px;letter-spacing:.16em}.feature h2{font:600 19px 'Space Grotesk';margin:25px 0 8px}.feature p{color:#98a5bb;font-size:13px;line-height:1.6;margin:0}
+footer{padding:42px 0 16px;color:#65728b;font-size:11px;letter-spacing:.04em}
+@media(max-width:700px){.shell{padding:22px}.hero{padding:75px 0 45px}.grid{grid-template-columns:1fr}.feature{min-height:130px}.feature h2{margin-top:17px}}
